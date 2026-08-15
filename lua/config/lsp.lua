@@ -68,3 +68,20 @@ vim.lsp.config["gdscript"] = {
 
 vim.lsp.enable("gdscript")
 
+
+-- ====================================
+-- RUST-ANALYZER (Rust LSP)
+-- ====================================
+vim.lsp.config["rust_analyzer"] = {
+    cmd = { "rust-analyzer" },
+    on_attach = on_attach,
+    capabilities = capabilities,
+    filetypes = { "rust" },
+    root_markers = {
+        "Cargo.toml",
+        "Cargo.lock",
+        ".git",
+    },
+}
+
+vim.lsp.enable("rust_analyzer")
