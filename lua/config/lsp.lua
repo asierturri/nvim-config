@@ -63,7 +63,9 @@ vim.lsp.enable("clangd")
 vim.lsp.config["gdscript"] = {
     name = "godot",
     cmd = vim.lsp.rpc.connect("127.0.0.1", 6005),
-	root_markers = { "project.godot"},
+    filetypes = { "gdscript" },
+    root_markers = { "project.godot" },
+    workspace_required = true,
 }
 
 vim.lsp.enable("gdscript")
